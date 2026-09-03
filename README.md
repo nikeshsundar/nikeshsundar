@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on AI/ML & Full-Stack projects<br>👯 I’m looking to collaborate on AI startups, SaaS products & innovative tech ideas<br>🤝 I’m looking for help with internships, open-source contributions & startup building<br>🌱 I’m currently learning Python, Machine Learning, Data Structures & Web Development<br>💬 Ask me about AI, Data Science, Startups, Tech Careers & Productivity<br>⚡ Fun fact: I love turning crazy ideas into real projects
+ I love turning crazy ideas into real projects
 
 
 ## 🌐 Socials:
